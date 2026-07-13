@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>VASANAM — Type the vibe</title>
+<meta name="description" content="A typing test built from Tanglish movie-caption energy. Type fast, type Tanglish.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <div class="wordmark">
+    <span class="wordmark-main">VASA<span class="accent">NAM</span></span>
+  </div>
+  <div class="topbar-right">
+    <button class="history-btn" id="historyBtn" type="button">
+      <span class="live-dot"></span>
+      <span class="live-label">History</span>
+    </button>
+  </div>
+</header>
+
+<main class="stage">
+
+  <section class="hero" id="hero">
+    <p class="eyebrow">a typing test with a Kollywood accent</p>
+    <h1 class="hero-title">Type it like<br>you'd caption it.</h1>
+    <p class="hero-sub">20 original Tanglish lines. One reel a day. Press any key to roll camera.</p>
+  </section>
+
+  <section class="reel" id="reel" aria-live="polite">
+
+    <div class="reel-frame">
+      <div class="reel-meta">
+        <span class="scene-tag" id="sceneTag">SCENE 01 / 20</span>
+        <div class="hud">
+          <div class="hud-item">
+            <span class="hud-num" id="timerVal">60</span>
+            <span class="hud-label">sec</span>
+          </div>
+          <div class="hud-divider"></div>
+          <div class="hud-item">
+            <span class="hud-num" id="wpmLiveVal">0</span>
+            <span class="hud-label">wpm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subtitle-box" id="subtitleBox" tabindex="0">
+        <p class="subtitle-text" id="subtitleText"></p>
+        <div class="letterbox-top"></div>
+        <div class="letterbox-bottom"></div>
+      </div>
+
+      <div class="reel-footer">
+        <p class="hint"><kbd>tab</kbd> new scene &nbsp;&middot;&nbsp; <kbd>esc</kbd> refocus &nbsp;&middot;&nbsp; just start typing</p>
+      </div>
+    </div>
+
+    <input type="text" id="captureInput" class="capture-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-hidden="true">
+
+  </section>
+
+  <section class="results" id="results" aria-hidden="true">
+    <div class="results-card">
+      <p class="results-eyebrow">CUT. print it.</p>
+
+      <div class="meme-slot" id="memeSlot">
+        <img class="meme-img" id="memeImg" src="" alt="" />
+        <p class="meme-caption" id="memeCaption"></p>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-stat">
+          <span class="result-num" id="resWpm">0</span>
+          <span class="result-label">wpm</span>
+        </div>
+        <div class="result-stat">
+          <span class="result-num" id="resAcc">0%</span>
+          <span class="result-label">accuracy</span>
+        </div>
+        <div class="result-stat">
+          <span class="result-num" id="resTime">0s</span>
+          <span class="result-label">time</span>
+        </div>
+        <div class="result-stat">
+          <span class="result-num" id="resChars">0</span>
+          <span class="result-label">chars</span>
+        </div>
+      </div>
+      <p class="results-line" id="resultsLine">"—"</p>
+      <button class="btn-again" id="btnAgain">Roll next scene <kbd>tab</kbd></button>
+    </div>
+  </section>
+
+  <section class="history-panel" id="historyPanel" aria-hidden="true">
+    <div class="history-card">
+      <div class="history-head">
+        <p class="results-eyebrow">Past takes</p>
+        <button class="history-close" id="historyClose" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="history-list" id="historyList">
+        <p class="history-empty">No takes yet. Type a scene first.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <h2>What's the plot?</h2>
+      <p>VASANAM is a small typing test built around the way we actually text each other — half Tamil, half English, fully unbothered by grammar rules. Twenty lines, no login, no leaderboard drama. Just you, the clock, and a caption worth typing.</p>
+      <p class="about-credit">Built for TanglishCaptions' anniversary. More reels dropping later.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>VASANAM &copy; 2026</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
